@@ -4,8 +4,8 @@ As the project goes forward, we want to start doing more and more of our work in
 
 A great way to contribute to the swift for arduino and swift on microcontrollers generally, is to create wiki pages to help people newer than yourself.
 
-[Neopixels](neopixels)
-[Closures](closures)
+* [Neopixels](neopixels)
+* [Closures](closures)
 
 Various members have started to try out different boards. With the wide range out there, you can imagine there are some issues occasionally!
 
