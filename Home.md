@@ -6,7 +6,7 @@ A great way to contribute to the swift for arduino and swift on microcontrollers
 
 * [Neopixels](neopixels)
 * [Closures](closures)
-* [Arrays](Swift for Arduino Arrays)
+* [Swift for Arduino Arrays](arrays)
 
 Various members have started to try out different boards. With the wide range out there, you can imagine there are some issues occasionally!
 
