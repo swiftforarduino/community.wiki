@@ -1,4 +1,7 @@
-As you can see, the main program is only 112 bytes in length, which is very efficient. That's really the point of using swift, a powerful, expressive, safe language but compiling efficiently.
+There is a nice blog post explaining the intricate details of the memory space necessary for swift for Arduino. 
+[where-do-all-my-bytes-go?](https://swiftforarduino.blogspot.com/2020/07/where-do-all-my-bytes-go-analysis-of.html)
+
+## Excerpt
 
 Our internal Swift for Arduino libraries (AVR) contain functions adding up to 450 bytes. But they also have a fixed overhead; ISRs and constructors, that are always present in every program, 1636, over a quarter of the whole hex file size, that handle interrupts and setup. In our particular case, they are not used by our program so they represent space that could be harvested in an advanced build.
 Finally, gcc template code, start vectors, libgcc functions and libc functions, including an optimised vfprintf amount to another 3824 bytes, well over half the program size.  Some of this, like the 104 bytes of interrupt/reset vectors, are unavoidable, even in an assembly language hand written program.
