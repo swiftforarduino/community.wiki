@@ -1,5 +1,6 @@
-There is a nice blog post explaining the intricate details of the memory space necessary for swift for Arduino. 
-[where-do-all-my-bytes-go?](https://swiftforarduino.blogspot.com/2020/07/where-do-all-my-bytes-go-analysis-of.html)
+There is a nice blog post explaining the intricate details of the memory space necessary for swift for Arduino:
+ 
+[Where do all my bytes go?](https://swiftforarduino.blogspot.com/2020/07/where-do-all-my-bytes-go-analysis-of.html)
 
 ## Excerpt
 
