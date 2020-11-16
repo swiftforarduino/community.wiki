@@ -7,7 +7,7 @@ A great way to contribute to the swift for arduino and swift on microcontrollers
 * [Neopixels](neopixels)
 * [Closures](closures)
 * [Swift for Arduino Arrays](arrays)
-* [A technical overview of program sizes](hexfilesize)
+* [A technical overview of program sizes](hex-file-size)
 
 Various members have started to try out different boards. With the wide range out there, you can imagine there are some issues occasionally!
 
