@@ -9,7 +9,7 @@ A great way to contribute to the swift for arduino and swift on microcontrollers
 * [Swift for Arduino Arrays](arrays)
 * [A technical overview of program sizes](hex-file-size)
 * [Protocols and generics](Does-swift-for-arduino-support-protocols,-generics-or-existential-types%3F)
-* [Simulator/Simduino](simduino)[The Simulator] (simduino) (what is it based on and why does it use so much CPU?)
+* [Simulator/Simduino](simduino) (what is it based on and why does it use so much CPU?)
 
 Various members have started to try out different boards. With the wide range out there, you can imagine there are some issues occasionally!
 
