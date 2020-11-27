@@ -11,6 +11,7 @@ A great way to contribute to the swift for arduino and swift on microcontrollers
 * [Protocols and generics](Does-swift-for-arduino-support-protocols,-generics-or-existential-types%3F)
 * [Simulator/Simduino](simduino) (what is it based on and why does it use so much CPU?)
 * [Swift Philosophy Thoughts](swift-philosophy)
+* [Reading a buffer full of I2C registers](reading-i2c-registers-in-a-buffer) (can it overflow the buffer?)
 
 Various members have started to try out different boards. With the wide range out there, you can imagine there are some issues occasionally!
 
