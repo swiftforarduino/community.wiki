@@ -1,4 +1,4 @@
-### Introduction
+``### Introduction
 
 People who are new to Swift and who are not from a C/C++ background, once they have got their head around the idea of a kind of “safe by design” high performance language, often ask about array subscripting. After all this is one of the first areas that it’s still easy to make the language crash.
 
@@ -33,7 +33,22 @@ I’d argue, in a way, the question for them was “given that legacy constraint
 
 Which brings me neatly onto my next point…
 
-### Maybe it’s time we all just stopped using array indexing forever…
+### Maybe it’s time we all just stopped using array indexing… forever…
 
 Yes, I’m serious. Hear me out. 😄 
 
+As ever, I think the smart thing to do is to turn it on its head and say “what do you actually need array indexing for?” Or equivalently, “if it was removed from the language tomorrow, what would be impossible or hard to do?”
+
+Because really, if the answer was “uh… nothing I guess” then why not just remove it or deprecate it or add some great big warnings saying “don’t do this in your programs”. We’ve done that in a lot of places for a lot of things over the years. There should be no sacred cows. Many people have butted heads with defined initialisation and (after possible occasional quiet cussing) learned to love it for what it gives you.
+
+And I don’t think valid answers are “because people just expect it” or “because everyone does it don’t they?”
+
+To answer the “why” I tried to think of a few examples where I think you’d naturally reach for array indexing and where it might not be immediately obvious to a newer Swift dwveloper what an alternative would be.
+
+I came up with three scenarios I can think of. I’m very interested if there are more (feel free to comment and link again!)
+
+Note: this is a swift for Arduino program rather than a regular swift playground or whatever so there may be some bits people new to our platform don’t get… also for people who landed on this blog who aren’t interested in writing Swift on embedded microcontrollers, it would be cool if someone converts this to a pure regular big platform/“full fat” version one day, to get wider feedback on the ideas.
+
+```
+
+```
