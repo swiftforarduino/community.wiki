@@ -50,5 +50,95 @@ I came up with three scenarios I can think of. I’m very interested if there ar
 Note: this is a swift for Arduino program rather than a regular swift playground or whatever so there may be some bits people new to our platform don’t get… also for people who landed on this blog who aren’t interested in writing Swift on embedded microcontrollers, it would be cool if someone converts this to a pure regular big platform/“full fat” version one day, to get wider feedback on the ideas.
 
 ```
+import AVR
 
+// data
+let myArray = [0,19,34,112,2,1,0]
+let display = ["red","blue","red","red","blue","blue","blue"]
+
+// helper functions
+func activateFeature(feature: UInt8) {
+    // some action here, probably in a switch statement
+}
+
+// crude debounced pin read
+func debouncedPinActions(pin: Pin, action: () -> Bool) {
+    while true {
+        if digitalRead(pin: D4) {
+            // wait until button released
+            while digitalRead(pin: D4) {}
+        
+            let success = action()
+            
+            if !success { break }
+        
+            // crude debounce
+            delay(us: 300)
+        }
+    }
+}
+
+
+
+// *** CASE 1 ***
+
+// not preferred (uses subscripting):
+for i in 0..<myArray.count {
+  let element = myArray[i]
+  print("element is: \(element)")
+}
+
+// preferred (no subscripting):
+for element in myArray {
+    print("element is: \(element)")
+}
+
+
+
+
+// *** CASE 2 ***
+
+// not preferred (uses subscripting):
+for i in 0..<myArray.count {
+  let element = myArray[i]
+  let displayColor = display[i]
+  print("element: \(element) has color: \(displayColor)")
+}
+
+// preferred (no subscripting):
+for (element, displayColor) in zip(myArray,display) {
+    print("element: \(element) has color: \(displayColor)")
+}
+
+
+// *** CASE 3 ***
+
+// not preferred (uses subscripting):
+var currentFeature = 0
+debouncedPinActions(pin: D4) {
+    let element = myArray[Int(currentFeature)]
+    activateFeature(feature: element)
+    currentFeature += 1
+    return currentFeature < myArray.count
+}
+
+// preferred (no subscripting): 
+var iterator = myArray.makeIterator()
+debouncedPinActions(pin: D4) {
+    if let element = iterator.next() {
+        activateFeature(feature: element)
+        return true
+    } else {
+        // we have exhausted all the features, the user has pressed the button 7 times
+        return false
+    }
+}
 ```
+
+### conclusions
+
+I hope y’all find this discussion at least interesting and helpful. I came across this issue of course as a swift for Arduino platform team member. As with some other things, what is a nuisance on “the big platforms” becomes a downright existential crisis (no compiler pun intended) on our embedded platforms. You really don’t want your servo motor controller program to randomly crash or hang.
+
+I tried adding optional indexing on our “Microswift standard library” but in the end it was just too big a change and didn’t work properly with the compiler. (Our micro stdlib actually takes a subtly different compromise step, out of bounds indexing on arrays is bounded to upper/lower bounds.  On our platform the code snippet at the start of this blog will not crash but return 3… and yes it’s controversial!)
+
+So this set of ideas started as a pragmatic way “how do we get away from this problem altogether forever?” Or maybe as “what might Doug or Dave or Chris do??” ;)
