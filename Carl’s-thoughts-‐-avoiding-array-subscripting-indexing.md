@@ -1,4 +1,4 @@
-``### Introduction
+### Introduction
 
 People who are new to Swift and who are not from a C/C++ background, once they have got their head around the idea of a kind of “safe by design” high performance language, often ask about array subscripting. After all this is one of the first areas that it’s still easy to make the language crash.
 
@@ -135,7 +135,7 @@ debouncedPinActions(pin: D4) {
 }
 ```
 
-### conclusions
+### In conclusion
 
 I hope y’all find this discussion at least interesting and helpful. I came across this issue of course as a swift for Arduino platform team member. As with some other things, what is a nuisance on “the big platforms” becomes a downright existential crisis (no compiler pun intended) on our embedded platforms. You really don’t want your servo motor controller program to randomly crash or hang.
 
