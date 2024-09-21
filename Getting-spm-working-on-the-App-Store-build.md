@@ -39,8 +39,8 @@ In the meantime, our IDE still uses a custom built swift cross compiler that doe
 To use swiftpm binaries we either need to build a whole “regular” toolchain separately or use an already installed version from somewhere. In our current developer ID IDE version 6.1 this is provided by just invoking out to the command line tools installed with Xcode. Because developer ID apps are less restricted, our IDE and its XPC buildengine service can invoke outside programs installed on the same Mac without serious restrictions. So our package manager relies on Xcode. Not perfect but fine for most of us.
 
 
-App store app restrictions
-***
+### App store app restrictions
+
 The app store restrictions include sandboxing and code signing strict “laws”. One of which is all executable programs must exist in only one directory in the app, Contents/MacOS. They must be correctly signed and they cannot invoke much outside of their own programs except the most basic parts of unix/posix (ls or sed and so on).
 
 One small exception is our build engine is an XPC service, which is a bundle in Contents/XPCServices/BuildEngine.xpc. This has the same restriction again, so its own tools/binaries must exist only in its own Contents/MacOS.
