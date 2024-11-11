@@ -67,7 +67,7 @@ import delay
 
 ATmega328P.Portb.ddrb = 1<<5
 
-while true {
+while mainLoopRunning {
   ATmega328P.Portb.portb |= 1<<5
   delay_ms(1000)
   ATmega328P.Portb.portb &= ~(1<<5)
