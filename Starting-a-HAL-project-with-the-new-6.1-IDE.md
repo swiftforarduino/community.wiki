@@ -8,7 +8,7 @@
 
 1) Close "Swift For Arduino" if it is open.
 
-2) Open Finder and go into Applications, drag the "Swift for Arduino" application into the bin.
+2) Open Finder and go into Applications, drag the "Swift for Arduino" application into the Trash.
 
 3) From the Go menu, select "Go to Folder..." Then type in
 
@@ -16,7 +16,7 @@
 
 ...this will open up the your Library folder.
 
-4) Go into "Application Support", find the "SwiftForArduino" folder and drag it to the bin.
+4) Go into "Application Support", find the "SwiftForArduino" folder and drag it to the Trash.
 
 5) From the Go menu, select "Go to Folder..." Then type in
 
@@ -24,7 +24,7 @@
 
 ...this will open up the your Library folder again.
 
-6) Go into "Preferences", find the "com.petosoft.SwiftForArduino.plist" file and drag it to the bin.
+6) Go into "Preferences", find the "com.petosoft.SwiftForArduino.plist" file and drag it to the Trash.
 
 
 You have now cleaned up Swift For Arduino fully.
