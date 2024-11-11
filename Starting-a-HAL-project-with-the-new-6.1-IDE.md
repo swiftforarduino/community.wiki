@@ -3,9 +3,8 @@
 
 
 
-
-Fully removing existing S4A installation.
 ***
+### Fully removing existing S4A installation.
 
 1) Close "Swift For Arduino" if it is open.
 
@@ -30,13 +29,10 @@ Fully removing existing S4A installation.
 
 You have now cleaned up Swift For Arduino fully.
 
-
-
-
-
-
-Installing Swift for Arduino 6.1 and building the first project with "HAL".
 ***
+
+### Installing Swift for Arduino 6.1 and building the first project with "HAL".
+
 
 1) Go to https://www.swiftforarduino.com/ and download the package for the latest IDE.
 (While 6.1 is still in beta, you will use https://www.swiftforarduino.com/beta instead.)
@@ -76,4 +72,3 @@ while true {
 }
 
 8) Plug in an Arduino Uno or compatible board, and press the Upload button to build and upload your first program to your board. The indicator LED should start to blink at 0.5Hz (one second mark/space) as standard.
-
